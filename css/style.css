@@ -1117,10 +1117,13 @@ p {
 }
 
 /* Skill cards have different heights; a flex row keeps every row of four
-   aligned (Bootstrap 3 floats leave gaps under a tall card). */
+   aligned (Bootstrap 3 floats leave gaps under a tall card). align-items:
+   flex-start keeps that wrapping but stops cards stretching to the tallest
+   card in the row, which left a lot of dead space in shorter cards. */
 .skills-sec > .row {
   display: flex;
   flex-wrap: wrap;
+  align-items: flex-start;
 }
 .skills-sec > .row:before,
 .skills-sec > .row:after {
